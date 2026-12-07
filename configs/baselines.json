@@ -1,0 +1,66 @@
+{
+  "embedding_models": {
+    "text": "intfloat/e5-base-v2",
+    "multimodal": "openai/clip-vit-base-patch32"
+  },
+  "systems": {
+    "no_proxy": {
+      "kind": "exhaustive"
+    },
+    "LOTUS": {
+      "kind": "target",
+      "filter_proxy_model": "Qwen/Qwen3-VL-2B-Instruct",
+      "join_proxy": "embedding_cosine",
+      "default_target": 0.9,
+      "targets": [0.1, 0.3, 0.5, 0.7, 0.9],
+      "delta": 0.1,
+      "sampling_percentage": 0.1
+    },
+    "BARGAIN": {
+      "kind": "target",
+      "mode": "A",
+      "proxy": "embedding_cosine",
+      "default_target": 0.9,
+      "targets": [0.1, 0.3, 0.5, 0.7, 0.9],
+      "delta": 0.1
+    },
+    "ScaleDoc": {
+      "kind": "target",
+      "train_fraction": 0.05,
+      "calib_fraction": 0.05,
+      "default_target": 0.9,
+      "targets": [0.1, 0.3, 0.5, 0.7, 0.9]
+    },
+    "CSV": {
+      "kind": "budget",
+      "k_initial": 4,
+      "k_recluster": 2,
+      "consensus_threshold": 0.9,
+      "max_depth": 3,
+      "default_budget_pct": 10.0,
+      "budgets_pct": [5.0, 10.0, 15.0, 20.0, 25.0]
+    },
+    "UQE": {
+      "kind": "budget",
+      "batch_size": 16,
+      "default_budget_pct": 10.0,
+      "budgets_pct": [5.0, 10.0, 15.0, 20.0, 25.0]
+    },
+    "PROBE": {
+      "kind": "budget",
+      "default_budget_pct": 10.0,
+      "default_alpha": 0.5,
+      "budgets_pct": [5.0, 10.0, 15.0, 20.0, 25.0]
+    }
+  },
+  "ablations": {
+    "sampling_policies": ["sas", "uniform", "stratified", "top_k", "uqe_active"],
+    "sampling_budgets_pct": [5.0, 10.0, 15.0, 20.0, 25.0],
+    "refinement_stages": ["lr", "bias_diffusion", "full_refinement"],
+    "calibration_methods": ["platt", "gam", "none"],
+    "calibration_alphas": [0.0, 0.1, 0.3, 0.5, 0.7, 0.9],
+    "bargain_refined_modes": ["A", "P"],
+    "bargain_refined_targets": [0.1, 0.3, 0.5, 0.7, 0.9]
+  },
+  "seeds": [0, 1, 2, 3, 4]
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probe-artifact"
+version = "1.0.0"
+description = "PROBE: Learned Proxy-Based Execution for Highly Selective Multimodal Semantic Queries (VLDB Artifact)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "scikit-learn>=1.5.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.9.0",
+    "openai>=1.40.0",
+    "pillow>=10.0.0",
+    "huggingface_hub>=0.25.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "torch>=2.4.0",
+    "transformers>=4.57.0",
+    "faiss-cpu>=1.8.0",
+]
+spark = [
+    "pyspark>=3.5.0",
+    "pyarrow>=15.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["probe*"]

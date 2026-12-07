@@ -1,22 +1,15 @@
 __pycache__/
-*.pyc
-*.pyo
-.pytest_cache/
+*.py[cod]
+*.egg-info/
 .venv/
-venv/
-*.log
-
-# Local development notes
-docs/superpowers/
-docs/BASELINE_DOC_PLAN_PROMPT.md
-
-# Generated experiment outputs
-results/
+.pytest_cache/
 .cache/
-.playwright-mcp/
-*.bak
-*.bak_*
-
-# Local paper model bindings and separately obtained baseline sources.
-models.local.json
+results/
+models/
+data/SemBench/
+data/databases/
+data/smoke/
 external/
+*.npz
+*.log
+.DS_Store

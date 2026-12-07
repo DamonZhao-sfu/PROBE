@@ -1,0 +1,174 @@
+{
+  "main_queries": [
+    "mmqa_q2a",
+    "mmqa_q7",
+    "ecomm_q7",
+    "ecomm_q8",
+    "ecomm_q9",
+    "ecomm_q13",
+    "cars_q3",
+    "cars_q4",
+    "cars_q8",
+    "animals_q1",
+    "lro_113",
+    "lro_121",
+    "lro_202",
+    "lro_305"
+  ],
+  "low_selectivity_queries": [
+    "cars_q7",
+    "ecomm_q6",
+    "movie_q5"
+  ],
+  "workloads": {
+    "mmqa_q2a": {
+      "paper_name": "MMQA Q2a",
+      "scenario": "MMQA",
+      "operator": "join",
+      "modality": "text+image",
+      "size": 10400,
+      "positive_rate": 0.0005,
+      "scale_factor": 800
+    },
+    "mmqa_q7": {
+      "paper_name": "MMQA Q7",
+      "scenario": "MMQA",
+      "operator": "join",
+      "modality": "text+image",
+      "size": 230400,
+      "positive_rate": 2.17e-05,
+      "scale_factor": 200
+    },
+    "ecomm_q7": {
+      "paper_name": "Ecomm Q7",
+      "scenario": "E-commerce",
+      "operator": "join",
+      "modality": "text",
+      "size": 525625,
+      "positive_rate": 0.0094,
+      "scale_factor": 250
+    },
+    "ecomm_q8": {
+      "paper_name": "Ecomm Q8",
+      "scenario": "E-commerce",
+      "operator": "join",
+      "modality": "text+image",
+      "size": 115768,
+      "positive_rate": 0.0003,
+      "scale_factor": 250
+    },
+    "ecomm_q9": {
+      "paper_name": "Ecomm Q9",
+      "scenario": "E-commerce",
+      "operator": "join",
+      "modality": "text+image",
+      "size": 25440,
+      "positive_rate": 0.0265,
+      "scale_factor": 250
+    },
+    "ecomm_q13": {
+      "paper_name": "Ecomm Q13",
+      "scenario": "E-commerce",
+      "operator": "filter",
+      "modality": "text+image",
+      "size": 3992,
+      "positive_rate": 0.003,
+      "scale_factor": 250
+    },
+    "cars_q3": {
+      "paper_name": "Cars Q3",
+      "scenario": "Cars",
+      "operator": "filter",
+      "modality": "text+image",
+      "size": 10070,
+      "positive_rate": 0.0339,
+      "scale_factor": 157376
+    },
+    "cars_q4": {
+      "paper_name": "Cars Q4",
+      "scenario": "Cars",
+      "operator": "filter",
+      "modality": "text",
+      "size": 157269,
+      "positive_rate": 0.139,
+      "scale_factor": 157376
+    },
+    "cars_q8": {
+      "paper_name": "Cars Q8",
+      "scenario": "Cars",
+      "operator": "filter",
+      "modality": "text+image",
+      "size": 30130,
+      "positive_rate": 0.0054,
+      "scale_factor": 157376
+    },
+    "animals_q1": {
+      "paper_name": "Animals Q1",
+      "scenario": "Animals",
+      "operator": "filter",
+      "modality": "text+image",
+      "size": 1600,
+      "positive_rate": 0.061,
+      "scale_factor": 1600
+    },
+    "lro_113": {
+      "paper_name": "LRO 113",
+      "scenario": "Santos",
+      "operator": "join",
+      "modality": "text",
+      "size": 266,
+      "positive_rate": 0.00752
+    },
+    "lro_121": {
+      "paper_name": "LRO 121",
+      "scenario": "Santos",
+      "operator": "join",
+      "modality": "text",
+      "size": 1426,
+      "positive_rate": 0.00491
+    },
+    "lro_202": {
+      "paper_name": "LRO 202",
+      "scenario": "Movie",
+      "operator": "join",
+      "modality": "text",
+      "size": 384,
+      "positive_rate": 0.00781
+    },
+    "lro_305": {
+      "paper_name": "LRO 305",
+      "scenario": "Schools",
+      "operator": "join",
+      "modality": "text",
+      "size": 1421,
+      "positive_rate": 0.00774
+    },
+    "cars_q7": {
+      "paper_name": "Cars Q7",
+      "scenario": "Cars",
+      "operator": "filter",
+      "modality": "text+image",
+      "size": 30130,
+      "positive_rate": 0.147,
+      "scale_factor": 157376
+    },
+    "ecomm_q6": {
+      "paper_name": "Ecomm Q6",
+      "scenario": "E-commerce",
+      "operator": "join",
+      "modality": "text+image",
+      "size": 9280,
+      "positive_rate": 0.2,
+      "scale_factor": 4000
+    },
+    "movie_q5": {
+      "paper_name": "Movie Q5",
+      "scenario": "Movie",
+      "operator": "join",
+      "modality": "text",
+      "size": 65024,
+      "positive_rate": 0.497,
+      "scale_factor": 1000
+    }
+  }
+}

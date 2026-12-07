@@ -1,0 +1,77 @@
+{
+  "budget": {
+    "default_budget_pct": 10.0,
+    "kappa_L": 0.6
+  },
+  "sampling": {
+    "batch_fraction": 0.01,
+    "f_pilot": 0.3,
+    "p_star": 0.05,
+    "delta_sel": 0.05,
+    "M_train": 10,
+    "n_min": 2,
+    "eps_explore": 0.25,
+    "mu": 1.5,
+    "I_max": 6
+  },
+  "proxy": {
+    "pca_dim": 256,
+    "C_LR": 1.0,
+    "class_weight": "balanced"
+  },
+  "refinement": {
+    "knn_formula": "round(3 * log2(N))",
+    "beta": 0.8,
+    "gamma": 0.8,
+    "T_1": 50,
+    "T_2": 50,
+    "theta_ref": 0.5
+  },
+  "calibration": {
+    "n_bin": 10,
+    "eps_A": 0.2,
+    "R_fold_max": 5,
+    "logit_eps": 1e-6,
+    "nu_cp": 0.15,
+    "delta_cp": 0.05
+  },
+  "routing": {
+    "alpha": 0.5,
+    "quality_first_alpha": 0.9,
+    "cost_first_alpha": 0.1
+  },
+  "serving": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 16,
+    "concurrency": 128
+  },
+  "models": {
+    "expert": "google/gemma-4-26B-A4B-it",
+    "representation": "Qwen/Qwen3-VL-Reranker-2B",
+    "representations": {
+      "Qwen3-VL-Reranker-2B": {
+        "model": "Qwen/Qwen3-VL-Reranker-2B",
+        "kind": "cross_encoder"
+      },
+      "jina-reranker-m0": {
+        "model": "jinaai/jina-reranker-m0",
+        "kind": "cross_encoder"
+      },
+      "SigLIP": {
+        "model": "google/siglip-base-patch16-224",
+        "kind": "bi_encoder"
+      },
+      "CLIP-base": {
+        "model": "openai/clip-vit-base-patch32",
+        "kind": "bi_encoder"
+      }
+    },
+    "experts": {
+      "Gemma4-26B-A4B": "google/gemma-4-26B-A4B-it",
+      "Qwen3-VL-30B-A3B-Instruct": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "Qwen3.8-27B": "Qwen/Qwen3.8-27B",
+      "GLM-4.6V-Flash": "zai-org/GLM-4.6V-Flash"
+    }
+  }
+}

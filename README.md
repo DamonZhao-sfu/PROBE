@@ -9,7 +9,6 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab)](#quick-start)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-*Haikai Zhao · Haisheng Fu · Zhengjie Miao · Zhenman Fang*
 
 [Quick start](#quick-start) · [Experiments](#experiments) · [Full reproduction](#full-reproduction) · [Configuration](#configuration) · [Citation](#citation)
 
@@ -441,18 +440,7 @@ PROBE/
 
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for budget accounting, determinism and the artifact checklist.
 
-## Citation
 
-```bibtex
-@article{zhao2027probe,
-  title   = {PROBE: Learned Proxy-Based Execution for Highly Selective Multimodal Semantic Queries},
-  author  = {Zhao, Haikai and Fu, Haisheng and Miao, Zhengjie and Fang, Zhenman},
-  journal = {Proceedings of the VLDB Endowment},
-  volume  = {20},
-  year    = {2027},
-  note    = {Under submission}
-}
-```
 
 ## License
 
